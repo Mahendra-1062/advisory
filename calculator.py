@@ -24,6 +24,7 @@ def calculate_final_price(price, quantity, discount_percentage):
 
 
 def calculate_bulk_total(price, quantity):
+    """Apply a 10% discount when buying ten or more units."""
     if quantity >= 10:
         return calculate_total(price, quantity) * 0.90
 
