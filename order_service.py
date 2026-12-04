@@ -8,6 +8,7 @@ from calculator import calculate_final_price
 
 
 def create_order(user_id, price, quantity, discount_percentage):
+    """Validate the customer and return the calculated order summary."""
     user = get_user(user_id)
 
     if not validate_user(user):
